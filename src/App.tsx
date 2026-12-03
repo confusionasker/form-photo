@@ -88,7 +88,7 @@ export function App() {
 
       setLoadedImage(nextLoaded);
 
-      // If currently in Custom Mode with Maintain Aspect Ratio, sync custom dims reasonably
+      // If currently in Custom Mode with Maintain Aspect Ratio, sync custom dims reasonably..
       setConfig((prev) => {
         if (prev.presetId !== 'custom' || !prev.maintainAspectRatio) {
           return { ...prev, cropRect: null, manualQuality: null };
